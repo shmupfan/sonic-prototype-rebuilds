@@ -1,0 +1,17 @@
+# other people's files and anything built from them: never commit these
+/inputs/*
+!/inputs/README.md
+/work/
+/output/
+*.bin
+*.BIN
+*.gen
+*.png
+*.gif
+*.jpg
+*.npz
+*.npy
+*.S28
+*.ASM
+__pycache__/
+.DS_Store
