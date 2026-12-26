@@ -46,6 +46,34 @@ Differences from Sega's code:
 - A few pixels at the picture's edges were cropped by the magazine and are filled in.
 - Sega's A button went to the next scene. Only one scene survives, so here it swaps between the position in the code (33, 50) and the one in the magazine (124, 27).
 
+## Sonic 1 score contest version
+
+`SONIC1/USA` is the first release of Sonic 1, changed on 11 and 12 June 1991 for a high score contest. Sega's own document, `EVENT.DOC`, calls it a "3-minute system" for SOA, most likely Sega of America.
+
+| Change | Where |
+|---|---|
+| The game stops for good after 10,800 frames of play, which is three minutes at 60 Hz | `GAME.ASM` |
+| No pausing | `GAME.ASM` |
+| The giant ring needs 32,767 rings instead of 50, so there are no Special Stages from it | `RING.ASM` |
+
+- The three minutes are for the whole game, not each act. The timer only counts while the level clock runs, so title cards and bonus counts are free.
+- Nothing on screen shows the hidden timer. The freeze is deliberate: the document says to go to an "error state".
+- The document gives no date, place, judging rules or prize. Hidden Palace says the contest was never held. I have not confirmed that either way.
+
+### The damaged source
+
+Hidden Palace notes that this folder does not build as released, because some files are damaged. Three of them stop it: `ZONE.ASM`, `BOSS6.ASM` and `DATA/ZONE4MAP.ASM` have pieces of other files written over them. Clean copies of all three are in `SONIC3in1/3IN1_SON/SONIC`, and with those it builds.
+
+Sega's compiled copy from 12 June 1991 is not damaged. It is `SONIC1/USA/OBJ/AC.S28`, and it joins with the other compiled files in the folder.
+
+### The checks
+
+- Both routes give the same 524,288 byte ROM, SHA-1 `6857bf7c80fd5df4f1144f67a4ab0fe83f41a626`.
+- The checksum Sega wrote in the header, 8EF3, is the checksum of the ROM.
+- Joining the ordinary code file the same way gives the same ROM as `s1disasm` with `Revision = 0`.
+- In MAME it ignores Start during a level, and freezes at 3:00 on the clock if you stay on one life in one act.
+- The sound bank is used as supplied. I did not compile it.
+
 ## Sonic 2 REV02
 
 `s2disasm`'s `gameRevision = 2` differs from the real ROM. Its code fixes are right, but these settings are not:

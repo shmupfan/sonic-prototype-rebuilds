@@ -6,6 +6,7 @@ Nothing in this folder is included in the repository, and git ignores everything
 inputs/
   release/SONIC1/...               from the December 2026 source release
   release/SONIC2/...               from the December 2026 source release
+  release/SONIC3in1/...            from the December 2026 source release
   s1disasm/                        git clone of sonicretro/s1disasm
   s2disasm/                        git clone of sonicretro/s2disasm
   pictures/GHZ1_Jul90.png          Hidden Palace's still picture of the 1990 level

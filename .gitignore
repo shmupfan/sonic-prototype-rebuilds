@@ -12,6 +12,9 @@
 *.npz
 *.npy
 *.S28
+*.OBJ
+*.EVT
+*.EXE
 *.ASM
 __pycache__/
 .DS_Store
