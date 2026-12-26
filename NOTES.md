@@ -58,11 +58,13 @@ Differences from Sega's code:
 
 - The three minutes are for the whole game, not each act. The timer only counts while the level clock runs, so title cards and bonus counts are free.
 - Nothing on screen shows the hidden timer. The freeze is deliberate: the document says to go to an "error state".
-- The document gives no date, place, judging rules or prize. Hidden Palace says the contest was never held. I have not confirmed that either way.
+- The document gives no date, place, judging rules or prize. Hidden Palace asked former Sega of America staff. They remembered a high score contest on the 1991 retail tour, but not a special version of the game for it.
+
+Hidden Palace documented this version first, and [lists it as the June 13, 1991 build](https://hiddenpalace.org/Sonic_the_Hedgehog_(Jun_13,_1991_build)), compiled from the source. These scripts are a way to make and check it yourself, not a new find.
 
 ### The damaged source
 
-Hidden Palace notes that this folder does not build as released, because some files are damaged. Three of them stop it: `ZONE.ASM`, `BOSS6.ASM` and `DATA/ZONE4MAP.ASM` have pieces of other files written over them. Clean copies of all three are in `SONIC3in1/3IN1_SON/SONIC`, and with those it builds.
+Hidden Palace notes that this folder does not build as released, because some files are damaged. Three of them stop it: `ZONE.ASM`, `BOSS6.ASM` and `DATA/ZONE4MAP.ASM` have pieces of other files written over them. Clean copies of all three are in `SONIC3in1/3IN1_SON/SONIC`, as Hidden Palace also points out, and with those it builds.
 
 Sega's compiled copy from 12 June 1991 is not damaged. It is `SONIC1/USA/OBJ/AC.S28`, and it joins with the other compiled files in the folder.
 
